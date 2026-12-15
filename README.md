@@ -1,11 +1,12 @@
 ---
-icon: life-ring
+description: — your personal space to learn, practice, and improve your English.
+icon: house
 layout:
   width: wide
   title:
-    visible: false
+    visible: true
   description:
-    visible: false
+    visible: true
   tableOfContents:
     visible: false
   outline:
@@ -22,18 +23,40 @@ layout:
     visible: false
 ---
 
-# Help Center
+# Welcome to English Learning Hub
 
-<h2 align="center">IELTS Preparation</h2>
+{% columns %}
+{% column width="33.33333333333333%" %}
+Whether you're learning English from the beginning or improving your existing skills, this hub provides the resources you need to learn step by step.
 
-<p align="center">Welcome to the IELTS Preparation. Here, you'll find learning materials and practice resources to help you understand the IELTS test and gradually improve your English skills.</p>
+Explore easy-to-understand grammar lessons, useful vocabulary, everyday expressions, and IELTS resources—all in one place. Learn at your own pace with practical examples and simple explanations to build your confidence and improve your English.
 
 
 
-<table data-card-cover-appearance="icon" data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th><th data-hidden data-card-cover data-type="image">Cover image</th></tr></thead><tbody><tr><td><h3><i class="fa-leaf" style="color:$primary;">:leaf:</i></h3></td><td><h4><strong>Getting started</strong></h4></td><td>Get help with the basics</td><td><a href="https://app.gitbook.com/s/Yr2EoB0Qh6C6swmgDR5O/getting-started">Getting started</a></td><td></td></tr><tr><td>📙</td><td><h4>Reading</h4></td><td>Explore IELTS Reading Contents.</td><td><a href="https://app.gitbook.com/s/Yr2EoB0Qh6C6swmgDR5O/reading-passages">Reading Passages</a></td><td></td></tr><tr><td><h3>✍️</h3></td><td><h4>Writings</h4></td><td>Explore my own English writings.</td><td><a href="https://app.gitbook.com/s/Yr2EoB0Qh6C6swmgDR5O/my-writings">Writings</a></td><td></td></tr><tr><td><h3>👂</h3></td><td><h4><strong>Listening</strong></h4></td><td>Practice English Listening With Resources.</td><td><a href="https://app.gitbook.com/s/Yr2EoB0Qh6C6swmgDR5O/listening">Listening</a></td><td></td></tr><tr><td>📢</td><td><h4><strong>Speaking</strong></h4></td><td>Practice Speaking in English More.</td><td><a href="https://app.gitbook.com/s/Yr2EoB0Qh6C6swmgDR5O/speaking">Speaking</a></td><td></td></tr></tbody></table>
+<a href="http://app.gitbook.com/grammar" class="button primary">Explore Grammar</a><a href="http://app.gitbook.com/ielts" class="button secondary">IELTS Programs</a>
 
-&#x20;
 
-&#x20;
+{% endcolumn %}
 
-&#x20;
+{% column width="66.66666666666667%" %}
+<figure><img src=".gitbook/assets/98fe850f-ca41-4d39-bba7-e0b87e1451e6.png" alt=""><figcaption></figcaption></figure>
+
+
+{% endcolumn %}
+{% endcolumns %}
+
+
+
+
+
+***
+
+
+
+<h3 align="center">Explore Learning Areas</h3>
+
+<p align="center">Choose a topic to start your learning journey.</p>
+
+
+
+<table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th><th data-hidden data-card-cover data-type="files"></th></tr></thead><tbody><tr><td>📘</td><td><strong>Grammar</strong></td><td>Understand grammar rules<br>and sentence structures.</td><td><a href="https://app.gitbook.com/o/nzDwy2xPI0Jvaf87bK7r/s/vmRG1n0NCvZQL0rZHN2t/">Grammar</a></td><td><a href=".gitbook/assets/no-code.jpg">no-code.jpg</a></td></tr><tr><td><h4>🔤</h4></td><td><strong>Vocabulary &#x26; Expressions</strong></td><td>Learn useful words, meanings, examples, and everyday expressions.</td><td><a href="https://app.gitbook.com/s/vmRG1n0NCvZQL0rZHN2t/getting-started/your-first-project">Your first project</a></td><td><a href=".gitbook/assets/hosted.jpg">hosted.jpg</a></td></tr><tr><td><h4><i class="fa-terminal" style="color:$primary;">:terminal:</i></h4></td><td><strong>IELTS Preparation</strong></td><td>Get ready for IELTS with<br>focused practice materials.</td><td><a href="https://app.gitbook.com/o/nzDwy2xPI0Jvaf87bK7r/s/u6U610xdWHml35Ewr5cN/">Vocabularies</a></td><td><a href=".gitbook/assets/api-reference.jpg">api-reference.jpg</a></td></tr></tbody></table>
