@@ -1,7 +1,8 @@
 ---
 description: Learn English, one concept at a time.
 icon: house
-coverY: -56.79087267872315
+cover: .gitbook/assets/98fe850f-ca41-4d39-bba7-e0b87e1451e6.png
+coverY: -91.95590752804705
 layout:
   width: wide
   cover:
@@ -31,7 +32,7 @@ layout:
 # English Learning Hub
 
 {% columns %}
-{% column %}
+{% column width="83.33333333333334%" %}
 ## Welcome to **English Learning Hub**&#x20;
 
 #### — _your personal space to learn, practice, and improve your English._
@@ -47,8 +48,8 @@ layout:
 <a href="http://app.gitbook.com/grammar" class="button primary">Explore Grammar</a><a href="http://app.gitbook.com/ielts" class="button secondary">IELTS Programs</a>
 {% endcolumn %}
 
-{% column %}
-<div data-with-frame="true"><figure><img src=".gitbook/assets/Screenshot_1.png" alt=""><figcaption></figcaption></figure></div>
+{% column width="16.666666666666657%" %}
+
 {% endcolumn %}
 {% endcolumns %}
 
@@ -62,8 +63,6 @@ layout:
 
 <p align="center">Choose a topic to start your learning journey.</p>
 
-<button type="button" class="button primary" data-action="search" data-scope="space" data-icon="magnifying-glass">Search areas...</button>&#x20;
-
 
 
 <table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th><th data-hidden data-card-cover data-type="files"></th></tr></thead><tbody><tr><td>📘</td><td><strong>Grammar</strong></td><td>Understand grammar rules<br>and sentence structures.</td><td><a href="https://app.gitbook.com/o/nzDwy2xPI0Jvaf87bK7r/s/vmRG1n0NCvZQL0rZHN2t/">Grammar</a></td><td><a href=".gitbook/assets/no-code.jpg">no-code.jpg</a></td></tr><tr><td><h4>🔤</h4></td><td><strong>Vocabulary &#x26; Expressions</strong></td><td>Learn useful words, meanings, examples, and everyday expressions.</td><td><a href="https://app.gitbook.com/s/vmRG1n0NCvZQL0rZHN2t/getting-started/your-first-project">Your first project</a></td><td><a href=".gitbook/assets/hosted.jpg">hosted.jpg</a></td></tr><tr><td><h4><i class="fa-terminal" style="color:$primary;">:terminal:</i></h4></td><td><strong>IELTS Preparation</strong></td><td>Get ready for IELTS with<br>focused practice materials.</td><td><a href="https://app.gitbook.com/o/nzDwy2xPI0Jvaf87bK7r/s/u6U610xdWHml35Ewr5cN/">Vocabulary</a></td><td><a href=".gitbook/assets/api-reference.jpg">api-reference.jpg</a></td></tr></tbody></table>
@@ -71,6 +70,10 @@ layout:
 &#x20;
 
 ***
+
+
+
+<button type="button" class="button primary" data-action="search" data-scope="space" data-icon="magnifying-glass">Search areas...</button>&#x20;
 
 
 
