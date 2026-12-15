@@ -1,5 +1,5 @@
 ---
-description: — your personal space to learn, practice, and improve your English.
+description: Learn English, one concept at a time.
 icon: house
 layout:
   width: wide
@@ -23,10 +23,18 @@ layout:
     visible: false
 ---
 
-# Welcome to English Learning Hub
+# English Learning Hub
 
-{% columns %}
-{% column width="33.33333333333333%" %}
+<figure><img src=".gitbook/assets/98fe850f-ca41-4d39-bba7-e0b87e1451e6.png" alt=""><figcaption></figcaption></figure>
+
+
+
+## Welcome to English Learning Hub
+
+#### — your personal space to learn, practice, and improve your English.
+
+
+
 Whether you're learning English from the beginning or improving your existing skills, this hub provides the resources you need to learn step by step.
 
 Explore easy-to-understand grammar lessons, useful vocabulary, everyday expressions, and IELTS resources—all in one place. Learn at your own pace with practical examples and simple explanations to build your confidence and improve your English.
@@ -36,14 +44,6 @@ Explore easy-to-understand grammar lessons, useful vocabulary, everyday expressi
 <a href="http://app.gitbook.com/grammar" class="button primary">Explore Grammar</a><a href="http://app.gitbook.com/ielts" class="button secondary">IELTS Programs</a>
 
 
-{% endcolumn %}
-
-{% column width="66.66666666666667%" %}
-<figure><img src=".gitbook/assets/98fe850f-ca41-4d39-bba7-e0b87e1451e6.png" alt=""><figcaption></figcaption></figure>
-
-
-{% endcolumn %}
-{% endcolumns %}
 
 
 

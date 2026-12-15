@@ -1,3 +1,3 @@
 # Table of contents
 
-* [Welcome to English Learning Hub](README.md)
+* [English Learning Hub](README.md)
