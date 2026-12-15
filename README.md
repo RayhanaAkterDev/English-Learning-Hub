@@ -27,13 +27,25 @@ layout:
 
 {% columns %}
 {% column %}
-Welcome to **English Learning Hub** — your personal space to learn, practise, and improve your English.
+## Welcome to **English Learning Hub**&#x20;
+
+#### — your personal space to learn, practice, and improve your English.
+
+
+
+Whether you're starting with the basics or looking to strengthen your existing skills, this hub brings together learning materials to help you develop your English step by step.
+
+
 
 Explore clear grammar explanations, useful vocabulary, everyday expressions, and IELTS learning resources, all organized in one place. Whether you're building your foundation or developing your existing skills, learn at your own pace with practical examples and easy-to-follow lessons.
+
+
+
+<a href="http://app.gitbook.com/grammar" class="button primary">Explore Grammar</a><a href="http://app.gitbook.com/ielts" class="button secondary">IELTS Programs</a>
 {% endcolumn %}
 
 {% column %}
-<figure><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRunXlpQoFwqJnwXMFjjw1sVJqp1w-uMI3e306fU4t2l3lUeHafBkrbqm-9&#x26;s=10" alt="" width="563"><figcaption></figcaption></figure>
+<div data-with-frame="true"><figure><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRunXlpQoFwqJnwXMFjjw1sVJqp1w-uMI3e306fU4t2l3lUeHafBkrbqm-9&#x26;s=10" alt="" width="563"><figcaption></figcaption></figure></div>
 {% endcolumn %}
 {% endcolumns %}
 
