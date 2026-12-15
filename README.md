@@ -1,8 +1,13 @@
 ---
 description: Learn English, one concept at a time.
 icon: house
+coverY: -56.79087267872315
 layout:
   width: wide
+  cover:
+    visible: true
+    size: full
+    mask: none
   title:
     visible: true
   description:
@@ -29,15 +34,13 @@ layout:
 {% column %}
 ## Welcome to **English Learning Hub**&#x20;
 
-#### — your personal space to learn, practice, and improve your English.
+#### — _your personal space to learn, practice, and improve your English._
 
-
-
-Whether you're starting with the basics or looking to strengthen your existing skills, this hub brings together learning materials to help you develop your English step by step.
-
-
-
-Explore clear grammar explanations, useful vocabulary, everyday expressions, and IELTS learning resources, all organized in one place. Whether you're building your foundation or developing your existing skills, learn at your own pace with practical examples and easy-to-follow lessons.
+> Whether you're learning English from the beginning or improving your existing skills, this hub provides the resources you need to learn step by step.
+>
+>
+>
+> Explore easy-to-understand grammar lessons, useful vocabulary, everyday expressions, and IELTS resources—all in one place. Learn at your own pace with practical examples and simple explanations to build your confidence and improve your English.
 
 
 
@@ -45,13 +48,9 @@ Explore clear grammar explanations, useful vocabulary, everyday expressions, and
 {% endcolumn %}
 
 {% column %}
-<div data-with-frame="true"><figure><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRunXlpQoFwqJnwXMFjjw1sVJqp1w-uMI3e306fU4t2l3lUeHafBkrbqm-9&#x26;s=10" alt="" width="563"><figcaption></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src=".gitbook/assets/Screenshot_1.png" alt=""><figcaption></figcaption></figure></div>
 {% endcolumn %}
 {% endcolumns %}
-
-
-
-
 
 
 
@@ -59,21 +58,21 @@ Explore clear grammar explanations, useful vocabulary, everyday expressions, and
 
 
 
+<h3 align="center">Explore Learning Areas</h3>
+
+<p align="center">Choose a topic to start your learning journey.</p>
+
+<button type="button" class="button primary" data-action="search" data-scope="space" data-icon="magnifying-glass">Search areas...</button>&#x20;
 
 
 
-
-<button type="button" class="button primary" data-action="ask" data-icon="gitbook-assistant">Ask a question...</button>
-
-<button type="button" class="button secondary" data-action="ask" data-query="How do I get started?" data-icon="rocket-launch">Get started</button><button type="button" class="button secondary" data-action="ask" data-query="How do I authenticate with the developer platform?" data-icon="key">Authenticate</button><button type="button" class="button secondary" data-action="ask" data-query="How do I integrate with my stack?" data-icon="code">Integrate</button><button type="button" class="button secondary" data-action="ask" data-query="How do I contribute?" data-icon="code-pull-request">Contribute</button>
-
-&#x20;
-
-<table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th><th data-hidden data-card-cover data-type="files"></th></tr></thead><tbody><tr><td><h4><i class="fa-leaf" style="color:$primary;">:leaf:</i></h4></td><td><strong>No code</strong></td><td>Get started with the developer platform in 5 minutes.</td><td><a href="https://app.gitbook.com/s/vmRG1n0NCvZQL0rZHN2t/getting-started/quickstart">Quickstart</a></td><td><a href=".gitbook/assets/no-code.jpg">no-code.jpg</a></td></tr><tr><td><h4><i class="fa-server" style="color:$primary;">:server:</i></h4></td><td><strong>Hosted</strong></td><td>Learn more about hosting the developer platform.</td><td><a href="https://app.gitbook.com/s/vmRG1n0NCvZQL0rZHN2t/getting-started/your-first-project">Your first project</a></td><td><a href=".gitbook/assets/hosted.jpg">hosted.jpg</a></td></tr><tr><td><h4><i class="fa-terminal" style="color:$primary;">:terminal:</i></h4></td><td><strong>API reference</strong></td><td>Browse, test, and implement APIs.</td><td><a href="https://app.gitbook.com/o/nzDwy2xPI0Jvaf87bK7r/s/u6U610xdWHml35Ewr5cN/">Vocabulary</a></td><td><a href=".gitbook/assets/api-reference.jpg">api-reference.jpg</a></td></tr></tbody></table>
+<table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th><th data-hidden data-card-cover data-type="files"></th></tr></thead><tbody><tr><td>📘</td><td><strong>Grammar</strong></td><td>Understand grammar rules<br>and sentence structures.</td><td><a href="https://app.gitbook.com/o/nzDwy2xPI0Jvaf87bK7r/s/vmRG1n0NCvZQL0rZHN2t/">Grammar</a></td><td><a href=".gitbook/assets/no-code.jpg">no-code.jpg</a></td></tr><tr><td><h4>🔤</h4></td><td><strong>Vocabulary &#x26; Expressions</strong></td><td>Learn useful words, meanings, examples, and everyday expressions.</td><td><a href="https://app.gitbook.com/s/vmRG1n0NCvZQL0rZHN2t/getting-started/your-first-project">Your first project</a></td><td><a href=".gitbook/assets/hosted.jpg">hosted.jpg</a></td></tr><tr><td><h4><i class="fa-terminal" style="color:$primary;">:terminal:</i></h4></td><td><strong>IELTS Preparation</strong></td><td>Get ready for IELTS with<br>focused practice materials.</td><td><a href="https://app.gitbook.com/o/nzDwy2xPI0Jvaf87bK7r/s/u6U610xdWHml35Ewr5cN/">Vocabulary</a></td><td><a href=".gitbook/assets/api-reference.jpg">api-reference.jpg</a></td></tr></tbody></table>
 
 &#x20;
 
-&#x20;
+***
+
+
 
 {% columns %}
 {% column width="50%" %}
@@ -284,33 +283,3 @@ If the request succeeds, you should get a response like this:
 {% endstepper %}
 {% endcolumn %}
 {% endcolumns %}
-
-&#x20;
-
-&#x20;
-
-{% columns %}
-{% column width="50%" %}
-<figure><img src="https://gitbookio.github.io/onboarding-template-images/placeholder.png" alt=""><figcaption></figcaption></figure>
-{% endcolumn %}
-
-{% column width="50%" valign="middle" %}
-## Learn more about the developer platform
-
-Read guides, watch tutorials, and learn more about working with the developer platform and integrating it with your own stack.
-
-<a href="https://app.gitbook.com/s/vmRG1n0NCvZQL0rZHN2t/guides/guides" class="button primary" data-icon="book-open">Guides</a> <a href="https://app.gitbook.com/s/vmRG1n0NCvZQL0rZHN2t/" class="button secondary" data-icon="book">Documentation</a>
-{% endcolumn %}
-{% endcolumns %}
-
-&#x20;
-
-&#x20;
-
-<h2 align="center">Join a community of over 3,000 developers</h2>
-
-<p align="center">Join our Discord community or create your first PR in just a few steps.</p>
-
-<table data-card-size="large" data-view="cards"><thead><tr><th></th><th></th><th></th><th></th><th data-hidden data-card-cover data-type="files"></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h4><i class="fa-discord">:discord:</i></h4></td><td><strong>Discord community</strong></td><td>Join our Discord community to post questions, get help, and share resources with over 3,000 like-minded developers.</td><td><a href="https://www.gitbook.com/" class="button secondary">Join Discord</a></td><td></td><td><a href="https://www.gitbook.com/">https://www.gitbook.com/</a></td></tr><tr><td><h4><i class="fa-github">:github:</i></h4></td><td><strong>GitHub</strong></td><td>Our product is 100% open source and built by developers just like you. Head to our GitHub repository to learn how to submit your first PR.</td><td><a href="https://github.com/GitbookIO/gitbook-templates" class="button secondary">Submit a PR</a></td><td></td><td><a href="https://www.gitbook.com/">https://www.gitbook.com/</a></td></tr></tbody></table>
-
-&#x20;
