@@ -1,5 +1,5 @@
 ---
-description: Welcome to your team’s developer platform
+description: Learn English, one concept at a time.
 icon: house
 layout:
   width: wide
@@ -23,7 +23,33 @@ layout:
     visible: false
 ---
 
-# Developer Platform
+# English Learning Hub
+
+{% columns %}
+{% column %}
+Welcome to **English Learning Hub** — your personal space to learn, practise, and improve your English.
+
+Explore clear grammar explanations, useful vocabulary, everyday expressions, and IELTS learning resources, all organized in one place. Whether you're building your foundation or developing your existing skills, learn at your own pace with practical examples and easy-to-follow lessons.
+{% endcolumn %}
+
+{% column %}
+<figure><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRunXlpQoFwqJnwXMFjjw1sVJqp1w-uMI3e306fU4t2l3lUeHafBkrbqm-9&#x26;s=10" alt="" width="563"><figcaption></figcaption></figure>
+{% endcolumn %}
+{% endcolumns %}
+
+
+
+
+
+
+
+***
+
+
+
+
+
+
 
 <button type="button" class="button primary" data-action="ask" data-icon="gitbook-assistant">Ask a question...</button>
 
