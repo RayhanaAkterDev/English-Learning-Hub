@@ -20,7 +20,9 @@ She pushed the rusty gate carefully nothing moved. But as she stepped closer, sh
 
 {% tabs %}
 {% tab title="Vocabulary" %}
-
+{% content-ref url="https://app.gitbook.com/o/nzDwy2xPI0Jvaf87bK7r/s/u6U610xdWHml35Ewr5cN/" %}
+[Vocabularies](https://app.gitbook.com/o/nzDwy2xPI0Jvaf87bK7r/s/u6U610xdWHml35Ewr5cN/)
+{% endcontent-ref %}
 {% endtab %}
 
 {% tab title="Expressions" %}
