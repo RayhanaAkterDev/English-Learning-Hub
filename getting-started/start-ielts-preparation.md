@@ -12,7 +12,7 @@ Explore practice passages, writing tasks, sample answers, vocabulary, and useful
 
 {% stepper %}
 {% step %}
-#### [IELTS Reading](https://english-learning-hub.gitbook.io/english-learning-hub/ielts/~/revisions/HLy3rWoWKFlTo6jOFu3F/reading-passages/all-passages)
+#### [IELTS Reading](../reading-passages/all-passages.md)
 
 Improve your reading skills with IELTS practice passages, comprehension questions, vocabulary exercises, and answer explanations. Learn to find key information and understand different question types.
 {% endstep %}
