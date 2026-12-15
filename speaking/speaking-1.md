@@ -1,6 +1,6 @@
 ---
 description: 'Date: 15/12/2026 | Tuesday'
-icon: hand-holding-heart
+icon: user-microphone
 ---
 
 # Speaking #1

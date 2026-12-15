@@ -18,19 +18,19 @@ Improve your reading skills with IELTS practice passages, comprehension question
 {% endstep %}
 
 {% step %}
-#### **IELTS Writing**
+#### [**IELTS Writing**](../my-writings/all-writings.md)
 
 Develop your IELTS Writing skills with comprehensive guidance for Task 1 and Task 2. Explore question analysis, essay structures, practical writing techniques, and sample responses to understand how to organize your ideas and present them effectively.
 {% endstep %}
 
 {% step %}
-#### **IELTS Listening**
+#### [**IELTS Listening**](../listening/listening-resources.md)
 
 Enhance your listening skills through audio-based practice, different question types, and guided exercises. Learn to identify key information, recognize paraphrasing, understand different accents, and follow conversations and discussions with greater accuracy.
 {% endstep %}
 
 {% step %}
-#### **IELTS Speaking**
+#### [**IELTS Speaking**](../speaking/my-audios.md)
 
 Improve your speaking skills through practice questions, sample answers, useful expressions, and effective speaking techniques. Learn to organize your thoughts, develop your answers, express ideas naturally, and communicate with greater fluency and confidence.
 {% endstep %}

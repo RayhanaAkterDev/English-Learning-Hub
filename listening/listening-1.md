@@ -1,6 +1,6 @@
 ---
 description: 'Date: 15/12/2026 | Tuesday'
-icon: plug-circle-plus
+icon: headset
 ---
 
 # Listening #1

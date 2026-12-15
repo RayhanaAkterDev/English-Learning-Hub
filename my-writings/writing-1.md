@@ -1,6 +1,6 @@
 ---
 description: 04/12/2026 | Friday
-icon: user-plus
+icon: pen-line
 ---
 
 # Writing #1
@@ -40,5 +40,3 @@ By now, my 15 minutes are almost up, so I'll stop writing here. And here is my w
 {% endhint %}
 {% endtab %}
 {% endtabs %}
-
->

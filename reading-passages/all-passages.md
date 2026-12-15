@@ -1,6 +1,6 @@
 # All Passages
 
-{% content-ref url="../my-writings/writing-1.md" %}
-[writing-1.md](../my-writings/writing-1.md)
+{% content-ref url="passage-1.md" %}
+[passage-1.md](passage-1.md)
 {% endcontent-ref %}
 
