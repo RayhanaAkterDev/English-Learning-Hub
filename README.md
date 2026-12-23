@@ -25,10 +25,10 @@ layout:
 
 # English Learning Hub
 
-<figure><img src=".gitbook/assets/98fe850f-ca41-4d39-bba7-e0b87e1451e6.png" alt=""><figcaption></figcaption></figure>
 
 
-
+{% columns %}
+{% column width="41.66666666666667%" %}
 ## Welcome to English Learning Hub
 
 #### — your personal space to learn, practice, and improve your English.
@@ -42,10 +42,14 @@ Explore easy-to-understand grammar lessons, useful vocabulary, everyday expressi
 
 
 <a href="https://english-learning-hub.gitbook.io/english-learning-hub/grammar/" class="button primary">Explore Grammar</a><a href="https://english-learning-hub.gitbook.io/english-learning-hub/ielts/" class="button secondary">IELTS Programs</a>
+{% endcolumn %}
+
+{% column width="58.33333333333333%" %}
 
 
-
-
+<figure><img src=".gitbook/assets/98fe850f-ca41-4d39-bba7-e0b87e1451e6.png" alt=""><figcaption></figcaption></figure>
+{% endcolumn %}
+{% endcolumns %}
 
 
 
