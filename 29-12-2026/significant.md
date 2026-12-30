@@ -54,7 +54,12 @@ metaLinks: {}
 {% endtab %}
 
 {% tab title="Word Family" %}
-
+| Word          | Category  | Meaning                     |
+| ------------- | --------- | --------------------------- |
+| Signify       | Verb      | বোঝানো / ইঙ্গিত করা         |
+| Significance  | Noun      | গুরুত্ব / তাৎপর্য           |
+| Significant   | Adjective | গুরুত্বপূর্ণ / তাৎপর্যপূর্ণ |
+| Significantly | Adverb    | উল্লেখযোগ্যভাবে             |
 {% endtab %}
 
 {% tab title="What to Remember" %}
