@@ -25,50 +25,43 @@ layout:
 # Eventually
 
 {% tabs %}
-{% tab title="Meta Data" %}
-<table data-header-hidden="false" data-header-sticky data-first-column-sticky data-search="false"><thead><tr><th width="208.385986328125" data-colspan="2">Eventually</th><th></th></tr></thead><tbody><tr><td>Sl.</td><td>12</td></tr><tr><td>Pronunciation</td><td><a href="https://dictionary.cambridge.org/dictionary/english/eventually?q=Eventually">/ɪˈven.tʃu.ə.li/</a></td></tr><tr><td>Category</td><td>Adverb</td></tr><tr><td>Meaning</td><td>অবশেষে, শেষ পর্যন্ত, পরিশেষে।</td></tr><tr><td>Definition</td><td>At the end of a process or period of time, especially after difficulties or delays.</td></tr></tbody></table>
+{% tab title="Vocabulary Info" %}
+{% hint style="info" icon="font-case" %}
+<table data-header-hidden data-header-sticky data-first-column-sticky data-search="false"><thead><tr><th width="208.385986328125"></th><th></th></tr></thead><tbody><tr><td>Sl.</td><td>12</td></tr><tr><td>Pronunciation</td><td><a href="https://dictionary.cambridge.org/dictionary/english/eventually?q=Eventually">/ɪˈven.tʃu.ə.li/</a></td></tr><tr><td>Category</td><td>Adverb</td></tr><tr><td>Meaning</td><td>অবশেষে, শেষ পর্যন্ত, পরিশেষে</td></tr><tr><td>Definition</td><td>At the end of a process or period of time, especially after difficulties or delays.</td></tr><tr><td>Explanation</td><td>ধরো, তুমি English speaking improve করার জন্য নিয়মিত practice করছ। শুরুতে খুব একটা improvement দেখতে পাচ্ছ না, কিন্তু সময়ের সঙ্গে তোমার speaking skill উন্নত হতে শুরু করল। <br><br>কিছু সময় ও প্রচেষ্টার পর শেষ পর্যন্ত যে ফলাফলটি আসে, সেটি বোঝাতে <em>eventually</em> ব্যবহার করা হয়।</td></tr><tr><td>Usage</td><td><ul><li><strong>Progress &#x26; Learning:</strong> সময় ও প্রচেষ্টার পর কোনো উন্নতি বা শেখার ফলাফল আসলে।</li><li><strong>Personal Growth:</strong> ধীরে ধীরে অভিজ্ঞতা ও চেষ্টার মাধ্যমে নিজের মধ্যে পরিবর্তন এলে।</li><li><strong>Decisions &#x26; Outcomes:</strong> কোনো সিদ্ধান্ত বা প্রক্রিয়ার পর শেষ পর্যন্ত কী ফলাফল হলো, তা বোঝাতে।</li></ul></td></tr></tbody></table>
 
-{% hint style="info" icon="book" %}
-#### Description
 
-কোনো কিছু যখন সঙ্গে সঙ্গে ঘটে না, বরং কিছু সময়, চেষ্টা বা অপেক্ষার পর শেষ পর্যন্ত ঘটে, তখন _eventually_ ব্যবহার করা হয়।
 
-এটি সাধারণত কোনো process, journey, decision বা outcome-এর final result বোঝাতে ব্যবহৃত হয়।
-{% endhint %}
+***
 
-{% hint style="info" %}
-##### Examples
 
-1. After months of practice, she eventually became confident in speaking English.\
-   _— কয়েক মাস অনুশীলনের পর, সে শেষ পর্যন্ত English বলতে আত্মবিশ্বাসী হয়ে উঠল।_
-2. I hope all my hard work will eventually pay off.\
-   _— আমি আশা করি, আমার সব পরিশ্রম শেষ পর্যন্ত সার্থক হবে।_
-3. He struggled with the new subject at first but eventually understood it.\
-   _— প্রথমে নতুন বিষয়টি বুঝতে তার কষ্ট হয়েছিল, কিন্তু শেষ পর্যন্ত সে তা বুঝতে পেরেছিল।_
-4. If you remain consistent, you will eventually see progress.\
-   _— তুমি যদি ধারাবাহিকতা বজায় রাখো, তাহলে শেষ পর্যন্ত উন্নতি দেখতে পাবে।_
+
+##### Example
+
+| <p>After months of practice, she eventually became confident in speaking English.<br>— <em>কয়েক মাস অনুশীলনের পর সে শেষ পর্যন্ত English বলতে আত্মবিশ্বাসী হয়ে উঠল।</em></p>     |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| <p>I hope all my hard work will eventually pay off.<br>— <em>আমি আশা করি, আমার সব পরিশ্রম শেষ পর্যন্ত সার্থক হবে।</em></p>                                                      |
+| <p>He struggled with the new subject at first but eventually understood it.<br>— <em>প্রথমে নতুন বিষয়টি বুঝতে তার কষ্ট হয়েছিল, কিন্তু শেষ পর্যন্ত সে তা বুঝতে পেরেছিল।</em></p> |
 {% endhint %}
 {% endtab %}
 
 {% tab title="Common Combinations" %}
-<table data-search="false"><thead><tr><th>Combination</th><th>Meaning (Bangla)</th></tr></thead><tbody><tr><td>Eventually happen</td><td>শেষ পর্যন্ত ঘটা</td></tr><tr><td>Eventually become</td><td>শেষ পর্যন্ত হয়ে ওঠা</td></tr><tr><td>Eventually realise</td><td>অবশেষে উপলব্ধি করা</td></tr><tr><td>Eventually understand</td><td>শেষ পর্যন্ত বুঝতে পারা</td></tr><tr><td>Eventually succeed</td><td>শেষ পর্যন্ত সফল হওয়া</td></tr><tr><td>Eventually lead to</td><td>শেষ পর্যন্ত কোনো কিছুর দিকে নিয়ে যাওয়া</td></tr><tr><td>Eventually pay off</td><td>শেষ পর্যন্ত সার্থক হওয়া</td></tr><tr><td>Eventually find out</td><td>অবশেষে জানতে পারা</td></tr></tbody></table>
+{% hint style="info" %}
+
+
+<table data-search="false"><thead><tr><th>Combination</th><th>Meaning (Bangla)</th></tr></thead><tbody><tr><td>Eventually happen</td><td>শেষ পর্যন্ত ঘটা</td></tr><tr><td>Eventually become</td><td>শেষ পর্যন্ত হয়ে ওঠা</td></tr><tr><td>Eventually realise</td><td>অবশেষে উপলব্ধি করা</td></tr><tr><td>Eventually understand</td><td>শেষ পর্যন্ত বুঝতে পারা</td></tr><tr><td>Eventually succeed</td><td>শেষ পর্যন্ত সফল হওয়া</td></tr><tr><td>Eventually pay off</td><td>শেষ পর্যন্ত সার্থক হওয়া</td></tr></tbody></table>
+{% endhint %}
 {% endtab %}
 
 {% tab title="Word Family" %}
-| Word        | Category  | Meaning                        |
-| ----------- | --------- | ------------------------------ |
-| Event       | Noun      | ঘটনা                           |
-| Eventual    | Adjective | চূড়ান্ত / শেষ পর্যন্ত ঘটবে এমন |
-| Eventually  | Adverb    | অবশেষে / শেষ পর্যন্ত           |
-| Eventuality | Noun      | সম্ভাব্য ঘটনা বা পরিস্থিতি     |
-{% endtab %}
+{% hint style="info" %}
+<table><thead><tr><th width="147">Word</th><th width="142.1754150390625">Category</th><th>Example</th></tr></thead><tbody><tr><td>Event</td><td>Noun</td><td>The event attracted many people.</td></tr><tr><td>Eventual</td><td>Adjective</td><td>Her eventual success surprised everyone.</td></tr><tr><td>Eventuality</td><td>Noun</td><td>We should prepare for every eventuality.</td></tr></tbody></table>
+{% endhint %}
 
-{% tab title="What to Remember" %}
-* **Word type:** Adverb
-* **Related adjective:** Eventual
-* **Common structure:** Eventually + Verb
-* **Common collocations:** Eventually succeed, eventually realise, eventually become.
-* **Natural expression:** It will eventually pay off.
+{% hint style="info" %}
+**Important Distinction**
+
+* **Eventually:** কিছু সময়, চেষ্টা বা অপেক্ষার পর শেষ পর্যন্ত কিছু ঘটেছে বা ঘটবে।
+* **Finally:** দীর্ঘ অপেক্ষা, কোনো কাজের সমাপ্তি বা স্বস্তি বোঝাতে ব্যবহৃত হয়
 
 
 
@@ -76,28 +69,14 @@ layout:
 
 
 
-**Important distinction:**
+**Examples:**
 
-* **Eventually:** কিছু সময় বা প্রক্রিয়ার পর শেষ পর্যন্ত কিছু ঘটেছে বা ঘটবে।
-* **Finally:** শেষ পর্যন্ত; অনেক সময় দীর্ঘ অপেক্ষা, কোনো কাজের সমাপ্তি বা স্বস্তি বোঝায়।
-* **Ultimately:** সবকিছু বিবেচনা করার পর চূড়ান্তভাবে বা মূলত।
+I **eventually** finished my assignment.\
+— _আমি শেষ পর্যন্ত আমার অ্যাসাইনমেন্ট শেষ করেছি।_
 
-
-
-***
-
-
-
-**Example:**
-
-I eventually finished my assignment.\
-→ আমি শেষ পর্যন্ত আমার অ্যাসাইনমেন্ট শেষ করেছি।
-
-Finally, the meeting is over!\
-→ অবশেষে মিটিং শেষ হলো!
-{% endtab %}
-
-{% tab title="Practice Sentences" %}
-
+**Finally**, the meeting is over!\
+— _অবশেষে মিটিং শেষ হলো!_
+{% endhint %}
 {% endtab %}
 {% endtabs %}
+

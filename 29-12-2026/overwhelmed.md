@@ -25,46 +25,9 @@ layout:
 # Overwhelmed
 
 {% tabs %}
-{% tab title="Meta Data" %}
-<table data-header-hidden="false" data-header-sticky data-first-column-sticky data-search="false"><thead><tr><th width="208.385986328125" data-colspan="2">Overwhelmed</th><th></th></tr></thead><tbody><tr><td>Sl.</td><td>3</td></tr><tr><td>Pronunciation</td><td><a href="https://dictionary.cambridge.org/dictionary/english/overwhelmed?q=Overwhelmed">/ˌoʊ.vɚˈwelmd/</a></td></tr><tr><td>Category</td><td>Adjective</td></tr><tr><td>Meaning</td><td>অভিভূত, মানসিকভাবে চাপগ্রস্ত, কোনো কিছু সামলাতে গিয়ে অতিরিক্ত চাপ অনুভব করা।</td></tr><tr><td>Definition</td><td>Feeling that something is too much to deal with, especially because there is too much to do, too much to think about, or too many emotions.</td></tr></tbody></table>
-
-{% hint style="info" icon="book" %}
-#### Description
-
-আমরা যখন একসঙ্গে অনেক কাজ, দায়িত্ব বা সমস্যার মুখোমুখি হই এবং সেগুলো সামলানো কঠিন মনে হয়, তখন _overwhelmed_ ব্যবহার করতে পারি।
-
-এটি শুধু কাজের চাপের ক্ষেত্রেই নয়, অনেক সময় strong emotions বা কোনো বড় অভিজ্ঞতার কারণেও ব্যবহার হয়।
-{% endhint %}
-
-{% hint style="info" %}
-##### Examples
-
-1. I felt overwhelmed by the amount of work I had to finish. \
-   _—  আমাকে যে পরিমাণ কাজ শেষ করতে হতো, তা নিয়ে আমি অতিরিক্ত চাপে পড়ে গিয়েছিলাম।_
-2. She was overwhelmed with emotions after hearing the news. \
-   _— খবরটি শোনার পর সে আবেগে আপ্লুত হয়ে পড়েছিল।_
-3. Sometimes, I feel overwhelmed when I have too many things to do. \
-   _— কখনো কখনো অনেক কাজ একসঙ্গে থাকলে আমি সামলাতে না পেরে মানসিক চাপ অনুভব করি।_
-{% endhint %}
-{% endtab %}
-
-{% tab title="Common Combinations" %}
-<table data-search="false"><thead><tr><th>Combination</th><th>Meaning (Bangla)</th></tr></thead><tbody><tr><td>Feel overwhelmed</td><td>অতিরিক্ত চাপ অনুভব করা</td></tr><tr><td>Get overwhelmed</td><td>চাপে পড়ে যাওয়া</td></tr><tr><td>Be overwhelmed by something</td><td>কোনো কিছুর চাপে অভিভূত হওয়া</td></tr><tr><td>Overwhelmed with emotions</td><td>আবেগে আপ্লুত</td></tr><tr><td>Overwhelmed with work</td><td>কাজের চাপে বিপর্যস্ত</td></tr><tr><td>Completely overwhelmed</td><td>সম্পূর্ণভাবে সামলাতে না পারার মতো চাপে থাকা</td></tr><tr><td>Feel mentally overwhelmed</td><td>মানসিকভাবে অতিরিক্ত চাপ অনুভব করা</td></tr></tbody></table>
-{% endtab %}
-
-{% tab title="Word Family" %}
-<table><thead><tr><th width="214.52630615234375">Word</th><th width="200.0352783203125">Category</th><th>Meaning</th></tr></thead><tbody><tr><td>Overwhelm</td><td>Verb</td><td>অভিভূত বা অতিরিক্ত চাপে ফেলা</td></tr><tr><td>Overwhelmed</td><td>Adjective</td><td>অভিভূত / চাপে থাকা</td></tr><tr><td>Overwhelming</td><td>Adjective</td><td>অত্যধিক বা সামলানো কঠিন</td></tr><tr><td>Overwhelmingly</td><td>Adverb</td><td>অত্যন্ত বেশি মাত্রায়</td></tr></tbody></table>
-{% endtab %}
-
-{% tab title="What to Remember" %}
-* **Word type:** Adjective
-* **Common structure:** Feel / Be + Overwhelmed
-* **Common prepositions:** Overwhelmed by / Overwhelmed with
-* **Verb form:** Overwhelm
-* **Related adjective:** Overwhelming
-* **Important difference:**
-  * **Overwhelmed:** How someone feels.
-  * **Overwhelming:** Something that causes that feeling.
+{% tab title="Vocabulary Info" %}
+{% hint style="info" icon="font-case" %}
+<table data-header-hidden data-header-sticky data-first-column-sticky data-search="false"><thead><tr><th width="208.385986328125"></th><th></th></tr></thead><tbody><tr><td>Sl.</td><td>3</td></tr><tr><td>Pronunciation</td><td><a href="https://dictionary.cambridge.org/dictionary/english/overwhelmed?q=Overwhelmed">/ˌoʊ.vɚˈwelmd/</a></td></tr><tr><td>Category</td><td>Adjective</td></tr><tr><td>Meaning</td><td>অভিভূত; মানসিকভাবে অতিরিক্ত চাপে থাকা; কোনো কিছু সামলাতে হিমশিম খাওয়া</td></tr><tr><td>Definition</td><td>Feeling that something is too much to deal with, especially because there is too much to do, think about, or feel.</td></tr><tr><td>Explanation</td><td>ধরো, তোমার সামনে একসঙ্গে অনেক কাজ, পড়াশোনা ও দায়িত্ব জমে গেছে। কোনটা আগে করবে বা কীভাবে সব সামলাবে, তা বুঝতে পারছ না। এমন পরিস্থিতিতে তুমি <em>overwhelmed</em> অনুভব করতে পারো।</td></tr><tr><td>Usage</td><td><ul><li><strong>Workload &#x26; Responsibilities:</strong> একসঙ্গে অনেক কাজ বা দায়িত্ব সামলাতে গিয়ে মানসিক চাপে পড়ে গেলে।</li><li><strong>Stress &#x26; Pressure:</strong> অতিরিক্ত চাপ বা কঠিন পরিস্থিতির কারণে নিজেকে সামলাতে কষ্ট হলে।</li><li><strong>Strong Emotions:</strong> আনন্দ, দুঃখ, ভয় বা অন্য কোনো তীব্র আবেগে অভিভূত হয়ে পড়লে।</li></ul></td></tr></tbody></table>
 
 
 
@@ -72,14 +35,35 @@ layout:
 
 
 
-**Example:**
+##### Example
 
-The workload is overwhelming. → কাজের পরিমাণ সামলানো কঠিন।
-
-I feel overwhelmed. → আমি অতিরিক্ত চাপে অনুভব করছি।
+| <p>I feel overwhelmed with so much work.<br><em>— এত কাজের চাপে আমি হিমশিম খাচ্ছি।</em></p>                                                               |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| <p>She was overwhelmed with emotions after hearing the news.<br><em>— খবরটি শোনার পর সে আবেগে আপ্লুত হয়ে পড়েছিল।</em></p>                                 |
+| <p>Sometimes, I feel overwhelmed when I have too many things to do.<br><em>— অনেক কাজ একসঙ্গে থাকলে কখনো কখনো আমি অতিরিক্ত মানসিক চাপ অনুভব করি।</em></p> |
+{% endhint %}
 {% endtab %}
 
-{% tab title="Practice Sentences" %}
+{% tab title="Common Combinations" %}
+{% hint style="info" %}
+| Combination               | বাংলা অর্থ                      |
+| ------------------------- | ------------------------------- |
+| Feel overwhelmed          | অতিরিক্ত চাপ অনুভব করা          |
+| Get overwhelmed           | অতিরিক্ত চাপে পড়ে যাওয়া         |
+| Overwhelmed by something  | কোনো কিছুর কারণে চাপে পড়ে যাওয়া |
+| Overwhelmed with emotions | আবেগে আপ্লুত হওয়া               |
+| Overwhelmed with work     | কাজের চাপে হিমশিম খাওয়া         |
+{% endhint %}
+{% endtab %}
 
+{% tab title="Word Family" %}
+{% hint style="info" %}
+<table><thead><tr><th width="179.45614624023438">Word</th><th width="150.85964965820312">Category</th><th>Example</th></tr></thead><tbody><tr><td>Overwhelm</td><td>Verb</td><td>Too much work can overwhelm me.</td></tr><tr><td>Overwhelming</td><td>Adjective</td><td>The workload is overwhelming.</td></tr><tr><td>Overwhelmingly</td><td>Adverb</td><td>The response was overwhelmingly positive.</td></tr></tbody></table>
+{% endhint %}
 {% endtab %}
 {% endtabs %}
+
+
+
+
+

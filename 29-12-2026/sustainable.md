@@ -25,84 +25,63 @@ layout:
 # Sustainable
 
 {% tabs %}
-{% tab title="Meta Data" %}
-<table data-header-hidden="false" data-header-sticky data-first-column-sticky data-search="false"><thead><tr><th width="208.385986328125" data-colspan="2">Sustainable</th><th></th></tr></thead><tbody><tr><td>Sl.</td><td>16</td></tr><tr><td>Pronunciation</td><td><a href="https://dictionary.cambridge.org/dictionary/english/sustainable?q=Sustainable">/səˈsteɪ.nə.bəl/</a></td></tr><tr><td>Category</td><td>Adjective</td></tr><tr><td>Meaning</td><td>টেকসই, দীর্ঘস্থায়ী, দীর্ঘদিন ধরে বজায় রাখা সম্ভব এমন।</td></tr><tr><td>Definition</td><td>Able to continue over a long period of time without causing serious problems or using up resources.</td></tr></tbody></table>
+{% tab title="Vocabulary Info" %}
+{% hint style="info" icon="font-case" %}
+<table data-header-hidden data-header-sticky data-first-column-sticky data-search="false"><thead><tr><th width="208.385986328125"></th><th></th></tr></thead><tbody><tr><td>Sl.</td><td>16</td></tr><tr><td>Pronunciation</td><td><a href="https://dictionary.cambridge.org/dictionary/english/sustainable?q=Sustainable">/səˈsteɪ.nə.bəl/</a></td></tr><tr><td>Category</td><td>Adjective</td></tr><tr><td>Meaning</td><td>টেকসই, দীর্ঘমেয়াদে বজায় রাখা সম্ভব এমন</td></tr><tr><td>Definition</td><td>Able to continue for a long time without causing harm, creating excessive pressure, or using up resources.</td></tr><tr><td>Explanation</td><td><p>ধরো, তুমি প্রতিদিন ৫ ঘণ্টা English practice করার একটি routine তৈরি করলে। কিন্তু কয়েকদিন পরই এত বেশি চাপের কারণে routine-টি আর follow করতে পারছ না। </p><p></p><p>অন্যদিকে, প্রতিদিন ১ ঘণ্টা practice করার routine তুমি দীর্ঘদিন ধরে বজায় রাখতে পারছ।</p><p></p><p>দ্বিতীয় routine-টি বেশি <em>sustainable</em>, কারণ এটি দীর্ঘমেয়াদে চালিয়ে যাওয়া সম্ভব।</p></td></tr><tr><td>Usage</td><td><ul><li><strong>Personal Life:</strong> এমন habits, routines বা lifestyle বোঝাতে, যা দীর্ঘদিন ধরে চালিয়ে যাওয়া সম্ভব।</li><li><strong>Environment &#x26; Development:</strong> এমন কাজ বা উন্নয়ন বোঝাতে, যা natural resources নষ্ট না করে এবং ভবিষ্যৎ প্রজন্মের কথা বিবেচনা করে চালিয়ে যাওয়া সম্ভব।</li></ul></td></tr></tbody></table>
 
-{% hint style="info" icon="book" %}
-#### Description
 
-কোনো কাজ, অভ্যাস বা পদ্ধতি যখন দীর্ঘদিন ধরে চালিয়ে যাওয়া সম্ভব হয় এবং তা বজায় রাখতে অতিরিক্ত চাপ বা ক্ষতির সৃষ্টি করে না, তখন _sustainable_ ব্যবহার করা হয়।
 
-এটি শুধু environment বা natural resources-এর ক্ষেত্রে নয়; lifestyle, habits, development এবং personal growth-এর ক্ষেত্রেও ব্যবহৃত হয়।
-{% endhint %}
+***
 
-{% hint style="info" %}
-##### Examples
 
-1.  Building sustainable habits is more important than making temporary changes.
 
-    _— সাময়িক পরিবর্তন আনার চেয়ে দীর্ঘদিন ধরে বজায় রাখা সম্ভব এমন অভ্যাস তৈরি করা বেশি গুরুত্বপূর্ণ।_
-2.  We need to find a sustainable way to manage our daily responsibilities.
+##### Example
 
-    _— আমাদের দৈনন্দিন দায়িত্বগুলো সামলানোর জন্য একটি টেকসই উপায় খুঁজে বের করতে হবে।_
-3.  Sustainable development is important for future generations.
-
-    _— ভবিষ্যৎ প্রজন্মের জন্য টেকসই উন্নয়ন গুরুত্বপূর্ণ।_
-4.  I want to follow a sustainable routine that I can maintain even on difficult days.
-
-    _— আমি এমন একটি টেকসই রুটিন অনুসরণ করতে চাই, যা কঠিন দিনগুলোতেও বজায় রাখতে পারব।_
+| <p>A healthy lifestyle should be sustainable, not exhausting.<br><em>— স্বাস্থ্যকর জীবনযাপন এমন হওয়া উচিত, যা দীর্ঘদিন বজায় রাখা যায়; অতিরিক্ত ক্লান্তিকর নয়।</em></p>       |
+| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| <p>Studying for ten hours every day may not be sustainable for everyone.<br><em>— প্রতিদিন দশ ঘণ্টা পড়াশোনা করা সবার জন্য দীর্ঘদিন চালিয়ে যাওয়া সম্ভব নাও হতে পারে।</em></p> |
+| <p>The company is trying to develop more sustainable business practices.<br><em>— কোম্পানিটি আরও টেকসই business practices গড়ে তোলার চেষ্টা করছে।</em></p>                    |
+| <p>We need sustainable solutions to reduce environmental pollution.<br><em>— পরিবেশ দূষণ কমাতে আমাদের এমন সমাধান প্রয়োজন, যা দীর্ঘমেয়াদে কার্যকর থাকবে।</em></p>             |
 {% endhint %}
 {% endtab %}
 
 {% tab title="Common Combinations" %}
-<table data-search="false"><thead><tr><th>Combination</th><th>Meaning (Bangla)</th></tr></thead><tbody><tr><td>Sustainable lifestyle</td><td>টেকসই জীবনযাপন</td></tr><tr><td>Sustainable development</td><td>টেকসই উন্নয়ন</td></tr><tr><td>Sustainable growth</td><td>দীর্ঘস্থায়ী উন্নতি</td></tr><tr><td>Sustainable solution</td><td>দীর্ঘমেয়াদে কার্যকর সমাধান</td></tr><tr><td>Sustainable approach</td><td>টেকসই পদ্ধতি</td></tr><tr><td>Sustainable habits</td><td>দীর্ঘদিন বজায় রাখা সম্ভব এমন অভ্যাস</td></tr><tr><td>Sustainable environment</td><td>টেকসই পরিবেশ</td></tr><tr><td>Environmentally sustainable</td><td>পরিবেশগতভাবে টেকসই</td></tr><tr><td>Make something sustainable</td><td>কোনো কিছুকে টেকসই করে তোলা</td></tr></tbody></table>
+{% hint style="info" %}
+<table data-search="false"><thead><tr><th>Combination</th><th>Meaning (Bangla)</th></tr></thead><tbody><tr><td>Sustainable lifestyle</td><td>টেকসই জীবনযাপন</td></tr><tr><td>Sustainable development</td><td>টেকসই উন্নয়ন</td></tr><tr><td>Sustainable growth</td><td>দীর্ঘস্থায়ী উন্নতি</td></tr><tr><td>Sustainable solution</td><td>দীর্ঘমেয়াদে কার্যকর সমাধান</td></tr><tr><td>Sustainable approach</td><td>টেকসই পদ্ধতি</td></tr></tbody></table>
+{% endhint %}
 {% endtab %}
 
 {% tab title="Word Family" %}
-| Word           | Category  | Meaning                        |
-| -------------- | --------- | ------------------------------ |
-| Sustain        | Verb      | বজায় রাখা / টিকিয়ে রাখা        |
-| Sustained      | Adjective | অব্যাহত / দীর্ঘস্থায়ী          |
-| Sustainable    | Adjective | টেকসই                          |
-| Sustainability | Noun      | স্থায়িত্ব / টেকসই হওয়ার ক্ষমতা |
-| Sustainably    | Adverb    | টেকসইভাবে                      |
-{% endtab %}
+{% hint style="info" %}
+<table><thead><tr><th width="163.66665649414062">Word</th><th width="147.3333740234375">Category</th><th>Example</th></tr></thead><tbody><tr><td>Sustain</td><td>Verb</td><td>We need to sustain our progress over time.</td></tr><tr><td>Sustained</td><td>Adjective</td><td>Learning a language requires sustained effort.</td></tr><tr><td>Sustainability</td><td>Noun</td><td>Sustainability is important for environmental protection.</td></tr><tr><td>Sustainably</td><td>Adverb</td><td>Natural resources should be used sustainably.</td></tr></tbody></table>
+{% endhint %}
 
-{% tab title="What to Remember" %}
-* **Word type:** Adjective
-* **Verb form:** Sustain
-* **Noun form:** Sustainability
-* **Adverb form:** Sustainably
-* **Common structures:** Sustainable + Noun
-* **Common collocations:** Sustainable lifestyle, sustainable development, sustainable growth.
-* **Natural expression:** Build a sustainable routine.
+{% hint style="info" %}
+**Important Distinction: Sustainable vs. Permanent**
+
+* **Sustainable:** কোনো কিছু দীর্ঘদিন ধরে চালিয়ে যাওয়া বা বজায় রাখা সম্ভব।
+* **Permanent:** কোনো কিছু স্থায়ী; যা সহজে শেষ বা পরিবর্তন হয় না।
+* **Temporary:** কোনো কিছু সাময়িক; যা নির্দিষ্ট সময় পর শেষ হয়ে যায়।
 
 
 
-***
+**Examples:**
 
+I need a sustainable study routine.\
+_— আমার এমন একটি study routine দরকার, যা দীর্ঘদিন বজায় রাখতে পারব।_
 
+The building has a permanent structure.\
+_— ভবনটির কাঠামো স্থায়ী।_
 
-**Important distinction:**
+This is only a temporary solution.\
+_— এটি শুধুমাত্র একটি সাময়িক সমাধান।_
+{% endhint %}
 
-* **Sustainable:** দীর্ঘদিন ধরে বজায় রাখা সম্ভব এমন।
-* **Permanent:** স্থায়ী; যা শেষ হওয়ার কথা নয় বা দীর্ঘস্থায়ীভাবে থেকে যায়।
-* **Temporary:** সাময়িক; যা অল্প সময়ের জন্য থাকে।
+{% hint style="warning" %}
+**Remember**
 
-
-
-***
-
-
-
-**Example:**
-
-I want to build sustainable habits. → আমি টেকসই অভ্যাস তৈরি করতে চাই।
-
-This is a temporary solution. → এটি একটি সাময়িক সমাধান।
-{% endtab %}
-
-{% tab title="Practice Sentences" %}
-
+Sustainable আর Permanent এক নয়। কোনো কিছু permanent না হলেও সেটি sustainable হতে পারে। যেমন, একটি study routine চিরকাল একই রকম থাকবে না, কিন্তু দীর্ঘদিন অনুসরণ করা সম্ভব হতে পারে।
+{% endhint %}
 {% endtab %}
 {% endtabs %}
+
