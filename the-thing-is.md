@@ -25,119 +25,38 @@ layout:
 # The thing is
 
 {% tabs %}
-{% tab title="Explanation" %}
-<table data-search="false"><thead><tr><th width="254" data-colspan="2">The thing is</th><th></th></tr></thead><tbody><tr><td>Sl.</td><td>8</td></tr><tr><td>Type</td><td>Conversational Expression</td></tr><tr><td>Category</td><td>Natural Expressions &#x26; Communication</td></tr><tr><td>Formality</td><td>Informal–Neutral</td></tr><tr><td>Meaning</td><td>আসল ব্যাপার হলো; বিষয়টা হচ্ছে; সমস্যাটা হলো।</td></tr><tr><td>Definition</td><td>Used to introduce the main point, explain a situation, or give a reason, especially when clarifying something or expressing a concern.</td></tr><tr><td>Link</td><td><a href="https://dictionary.cambridge.org/dictionary/english/thing-is?q=The+Thing+Is">ttps://dictionary.cambridge.org/dictionary/english/thing-is?q=The+Thing+Is</a></td></tr></tbody></table>
+{% tab title="Expression Info" %}
+{% hint style="info" icon="head-side-speak" %}
+<table data-header-hidden data-search="false"><thead><tr><th width="199.6141357421875"></th><th></th></tr></thead><tbody><tr><td>Sl.</td><td>2</td></tr><tr><td>Type</td><td>Conversational Expression</td></tr><tr><td>Category</td><td>Natural Expressions &#x26; Communication</td></tr><tr><td>Formality</td><td>Informal–Neutral</td></tr><tr><td>Meaning</td><td>আসল ব্যাপার হলো; বিষয়টা হচ্ছে।</td></tr><tr><td>Definition</td><td>Used to introduce an important point, explain the real reason behind something, or clarify a situation.</td></tr><tr><td>Explanation</td><td><p><strong>The thing is...</strong> ব্যবহার করা হয় যখন তুমি কোনো situation-এর আসল বিষয়, কারণ বা সমস্যা explain করতে চাও। অনেক সময় কোনো প্রশ্নের সরাসরি উত্তর না দিয়ে তার পেছনের কারণ বোঝাতেও এই expression ব্যবহার করা হয়।<br></p><p>ধরো, তুমি অনেকদিন ধরে English শেখার চেষ্টা করছ, কিন্তু expected progress হচ্ছে না। তখন এর পেছনের আসল কারণ বোঝাতে বলতে পারো:<br></p><p><strong>"The thing is, I don't practise speaking regularly."</strong></p><p>— আসল ব্যাপার হলো, আমি নিয়মিত speaking practice করি না।</p></td></tr><tr><td>Source</td><td><a href="https://dictionary.cambridge.org/dictionary/english/thing-is">https://dictionary.cambridge.org/dictionary/english/thing-is</a></td></tr></tbody></table>
 
-{% hint style="info" %}
-### Description
-
-**The thing is** expression-টি ব্যবহার করা হয় যখন তুমি কোনো বিষয় সম্পর্কে আসল কথাটা বলতে চাও, কোনো পরিস্থিতি explain করতে চাও, অথবা নিজের সমস্যার কারণ তুলে ধরতে চাও।
+***
 
 
 
-অনেক সময় আমরা কোনো প্রশ্নের সরাসরি উত্তর না দিয়ে আগে একটু context দিতে চাই। তখন এই expression-টি বেশ natural শোনায়।
+##### Examples
 
-
-
-ধরো, কেউ তোমাকে জিজ্ঞেস করল:
-
-"Why haven't you started your English practice yet?"
-
-
-
-তুমি বলতে পারো: **"The thing is, I've been struggling to manage my time."**
-
-
-
-এখানে তুমি শুধু উত্তর দিচ্ছ না, বরং তোমার সমস্যার আসল কারণটাও explain করছ।
-{% endhint %}
-
-{% hint style="info" %}
-#### Examples
-
-1.  The thing is, I don't have enough time to finish everything today.
-
-    _— আসল ব্যাপার হলো, আজ সবকিছু শেষ করার মতো পর্যাপ্ত সময় আমার নেই।_
-2.  I want to join the course. The thing is, it's a little expensive.
-
-    _— আমি কোর্সটিতে ভর্তি হতে চাই। কিন্তু সমস্যা হলো, এটি একটু ব্যয়বহুল।_
-3.  The thing is, I'm not sure whether I'm making the right decision.
-
-    _— আসল ব্যাপার হলো, আমি নিশ্চিত নই যে আমি সঠিক সিদ্ধান্ত নিচ্ছি কি না।_
-4.  The thing is, learning new words isn't enough. I also need to use them in real sentences.
-
-    _— বিষয়টা হলো, শুধু নতুন শব্দ শেখাই যথেষ্ট নয়। সেগুলো বাস্তব বাক্যে ব্যবহার করাও আমার প্রয়োজন।_
-5.  I understand your point. The thing is, we need to consider the other possibilities too.
-
-    _— আমি তোমার কথাটা বুঝতে পারছি। তবে বিষয়টা হলো, আমাদের অন্য সম্ভাবনাগুলোও বিবেচনা করতে হবে।_
+| <p>The thing is, I don't have enough time to finish everything.</p><p>— আসল ব্যাপার হলো, সবকিছু শেষ করার মতো যথেষ্ট সময় আমার নেই।</p>      |
+| ------------------------------------------------------------------------------------------------------------------------------------------ |
+| <p>I want to help you, but the thing is, I don't know how.</p><p>— আমি তোমাকে সাহায্য করতে চাই, কিন্তু বিষয়টা হলো, আমি জানি না কীভাবে।</p> |
+| <p>The thing is, we need to make a decision today.</p><p>— আসল ব্যাপার হলো, আমাদের আজই একটা সিদ্ধান্ত নিতে হবে।</p>                        |
 {% endhint %}
 {% endtab %}
 
 {% tab title="Common Combinations" %}
-| Expression           | Bangla Meaning       |
-| -------------------- | -------------------- |
-| The thing is, ...    | আসল ব্যাপার হলো...   |
-| The thing is that... | বিষয়টা হলো যে...     |
-| Here's the thing...  | আসল কথাটা হলো...     |
-| That's the thing.    | আসল ব্যাপারটাই সেটি। |
-| The main thing is... | মূল বিষয়টি হলো...    |
+{% hint style="info" %}
+| Combination          | বাংলা অর্থ                |
+| -------------------- | ------------------------- |
+| The thing is,...     | আসল ব্যাপার হলো...        |
+| The thing is that... | বিষয়টা হলো যে...          |
+| But the thing is,... | কিন্তু আসল ব্যাপার হলো... |
+| Here's the thing,... | আসল কথাটা হলো...          |
+| The main thing is... | মূল বিষয়টা হলো...         |
+{% endhint %}
 {% endtab %}
 
 {% tab title="Similar Expressions" %}
-| Expression          | Meaning / Usage             |
-| ------------------- | --------------------------- |
-| The point is...     | মূল কথাটি হলো...            |
-| The problem is...   | সমস্যাটি হলো...             |
-| What I mean is...   | আমি যা বোঝাতে চাই তা হলো... |
-| Here's the thing... | আসল কথাটা হলো...            |
-
-***
-
-
-
-**Important distinction:**
-
-* **The thing is:** Introduces an explanation, concern or important point.
-* **The problem is:** Specifically highlights a difficulty or problem.
-* **The point is:** Emphasises the main idea or message.
-
-
-
-***
-
-
-
-**For example:**
-
-* The thing is, I have a lot of work to do. (পরিস্থিতি ব্যাখ্যা করছি।)
-* The problem is, I don't have enough time. (নির্দিষ্ট সমস্যাটি বলছি।)
-* The point is, we need to start somewhere. (মূল কথাটি তুলে ধরছি।)
-{% endtab %}
-
-{% tab title="Practice Sentences" %}
-{% hint style="warning" %}
-#### **What to Remember**
-
-* It is commonly used in everyday conversations.
-* It often appears at the beginning of a sentence.
-* A comma is commonly used after it when introducing a complete statement.
-* It can also be used in the middle of a conversation to introduce an explanation.
-* Avoid overusing it in formal academic writing.
+{% hint style="info" %}
+<table><thead><tr><th width="257.3333740234375">Expression</th><th>Meaning / Usage</th></tr></thead><tbody><tr><td>Here's the thing...</td><td>আসল কথাটা হলো; কোনো গুরুত্বপূর্ণ বিষয় explain করতে</td></tr><tr><td>The point is...</td><td>মূল কথা হলো; main point বোঝাতে</td></tr><tr><td>The problem is...</td><td>সমস্যাটা হলো; কোনো সমস্যা explain করতে</td></tr></tbody></table>
 {% endhint %}
-
-{% hint style="success" %}
-#### **Useful Sentence Patterns**
-
-* The thing is, + Subject + Verb + ...
-* The thing is that + Subject + Verb + ...
-* Subject + Verb + ... . The thing is, + explanation.
-{% endhint %}
-
-
-
-1. The thing is, I sometimes struggle with \_\_\_\_\_\_\_\_\_\_.
-2. I want to \_\_\_\_\_\_\_\_\_\_. The thing is, \_\_\_\_\_\_\_\_\_\_.
-3. The thing is that I need to \_\_\_\_\_\_\_\_\_\_ before \_\_\_\_\_\_\_\_\_\_.
 {% endtab %}
 {% endtabs %}
-
