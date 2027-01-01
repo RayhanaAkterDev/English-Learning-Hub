@@ -1,5 +1,4 @@
 ---
-description: Common expressions & word combinations
 layout:
   width: default
   title:
@@ -7,13 +6,13 @@ layout:
   description:
     visible: false
   tableOfContents:
-    visible: false
+    visible: true
   outline:
     visible: true
   pagination:
-    visible: false
+    visible: true
   metadata:
-    visible: false
+    visible: true
   tags:
     visible: true
   actions:
@@ -22,28 +21,53 @@ layout:
     visible: true
 ---
 
-# Expressions
+# Vocabularies
 
 {% stepper %}
 {% step %}
-##### Previous
+**Previous**
 
-1. [to-be-honest.md](to-be-honest.md "mention")
-2. [the-thing-is.md](the-thing-is.md "mention")
-3. [keep-my-eyes-open.md](keep-my-eyes-open.md "mention")
-4. [see-for-herself.md](see-for-herself.md "mention")
-5. [decide-to-do-something.md](decide-to-do-something.md "mention")
-6. [step-closer.md](step-closer.md "mention")
-7. [secretly-fear.md](secretly-fear.md "mention")
+[rumor.md](rumor.md "mention")
 {% endstep %}
 
 {% step %}
-##### 29/12/2026
+##### **29/12/2026**
 
-1. [make-the-most-of.md](29-12-2026/make-the-most-of.md "mention")
-2. [ive-been-meaning-to.md](29-12-2026/ive-been-meaning-to.md "mention")
-3. [as-far-as-i-know.md](29-12-2026/as-far-as-i-know.md "mention")
-4. [it-turns-out-that.md](29-12-2026/it-turns-out-that.md "mention")
-5. [im-getting-used-to.md](29-12-2026/im-getting-used-to.md "mention")
+1. [reluctant.md](29-12-2026/reluctant.md "mention")
+2. [overwhelmed.md](29-12-2026/overwhelmed.md "mention")
+3. [significant.md](29-12-2026/significant.md "mention")
+4. [gradually.md](29-12-2026/gradually.md "mention")
+5. [hesitate.md](29-12-2026/hesitate.md "mention")
+6. [accomplish.md](29-12-2026/accomplish.md "mention")
+7. [perspective.md](29-12-2026/perspective.md "mention")
+8. [genuine.md](29-12-2026/genuine.md "mention")
+9. [maintain.md](29-12-2026/maintain.md "mention")
+10. [opportunity.md](29-12-2026/opportunity.md "mention")
+11. [eventually.md](29-12-2026/eventually.md "mention")
+12. [uncertain.md](29-12-2026/uncertain.md "mention")
+13. [appreciate.md](29-12-2026/appreciate.md "mention")
+14. [determined.md](29-12-2026/determined.md "mention")
+15. [sustainable.md](29-12-2026/sustainable.md "mention")
+16. [adapt.md](29-12-2026/adapt.md "mention")
+17. [consistent.md](29-12-2026/consistent.md "mention")
+18. [expand.md](29-12-2026/expand.md "mention")
+19. [prioritize.md](29-12-2026/prioritize.md "mention")
+20. [beneficial.md](29-12-2026/beneficial.md "mention")
+{% endstep %}
+
+{% step %}
+##### **01/01/2027**
+
+1. [approach.md](01-01-2027/approach.md "mention")
+2. [aware.md](01-01-2027/aware.md "mention")
+3. [capable.md](01-01-2027/capable.md "mention")
+4. [circumstance.md](01-01-2027/circumstance.md "mention")
+5. [commitment.md](01-01-2027/commitment.md "mention")
+6. [concentrate.md](01-01-2027/concentrate.md "mention")
+7. [consequence.md](01-01-2027/consequence.md "mention")
+8. [considerable.md](01-01-2027/considerable.md "mention")
+9. [efficient.md](01-01-2027/efficient.md "mention")
+10. [overcome.md](01-01-2027/overcome.md "mention")
+11. [realistic.md](01-01-2027/realistic.md "mention")
 {% endstep %}
 {% endstepper %}
